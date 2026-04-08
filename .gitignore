@@ -1,0 +1,6 @@
+bin/
+opj/
+.vs/
+packages/
+*.user
+*.suo
